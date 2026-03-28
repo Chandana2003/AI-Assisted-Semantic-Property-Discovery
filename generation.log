@@ -1,0 +1,985 @@
+2026-03-15 15:42:51,175  INFO  Loaded properties for 250 programs.
+2026-03-15 15:42:51,205  INFO  Using model: gemini-2.0-flash
+2026-03-15 15:42:51,206  INFO  Will generate tests for 250 programs.
+2026-03-15 15:42:51,218  INFO  AFC is enabled with max remote calls: 10.
+2026-03-15 15:42:51,539  INFO  HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:42:51,541  WARNING  [ad_mix] Rate limited. Waiting 30s...
+2026-03-15 15:43:21,544  INFO  AFC is enabled with max remote calls: 10.
+2026-03-15 15:43:21,750  INFO  HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:43:21,752  WARNING  [ad_mix] Rate limited. Waiting 60s...
+2026-03-15 15:44:21,652  INFO  AFC is enabled with max remote calls: 10.
+2026-03-15 15:44:21,880  INFO  HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:44:21,882  WARNING  [ad_mix] Rate limited. Waiting 90s...
+2026-03-15 15:45:51,885  ERROR  [FAIL] ad_mix — all attempts failed.
+2026-03-15 15:45:51,889  INFO  AFC is enabled with max remote calls: 10.
+2026-03-15 15:45:52,154  INFO  HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:45:52,156  WARNING  [adjust_allocation] Rate limited. Waiting 30s...
+2026-03-15 15:46:22,160  INFO  AFC is enabled with max remote calls: 10.
+2026-03-15 15:46:22,373  INFO  HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:46:22,375  WARNING  [adjust_allocation] Rate limited. Waiting 60s...
+2026-03-15 15:47:22,378  INFO  AFC is enabled with max remote calls: 10.
+2026-03-15 15:47:22,807  INFO  HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:47:22,809  WARNING  [adjust_allocation] Rate limited. Waiting 90s...
+2026-03-15 15:53:46,535  INFO  Loaded properties for 250 programs.
+2026-03-15 15:53:46,555  INFO  Using model: gpt-4o-mini
+2026-03-15 15:53:46,557  INFO  Will generate tests for 250 programs.
+2026-03-15 15:53:48,720  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:53:48,721  INFO  Retrying request to /chat/completions in 0.464008 seconds
+2026-03-15 15:53:49,699  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:53:49,700  INFO  Retrying request to /chat/completions in 0.928410 seconds
+2026-03-15 15:53:51,160  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:53:51,162  WARNING  [ad_mix] Rate limited. Waiting 30s...
+2026-03-15 15:54:21,879  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:54:21,880  INFO  Retrying request to /chat/completions in 0.388819 seconds
+2026-03-15 15:54:22,360  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:54:22,361  INFO  Retrying request to /chat/completions in 0.948362 seconds
+2026-03-15 15:54:23,900  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:54:23,902  WARNING  [ad_mix] Rate limited. Waiting 60s...
+2026-03-15 15:55:24,316  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:55:24,319  INFO  Retrying request to /chat/completions in 0.488075 seconds
+2026-03-15 15:55:26,567  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:55:26,568  INFO  Retrying request to /chat/completions in 0.869308 seconds
+2026-03-15 15:55:27,529  INFO  HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 15:55:27,531  WARNING  [ad_mix] Rate limited. Waiting 90s...
+2026-03-15 15:59:39,213  INFO  Loaded properties for 250 programs.
+2026-03-15 15:59:39,234  INFO  Using model: llama-3.3-70b-versatile
+2026-03-15 15:59:39,235  INFO  Will generate tests for 250 programs.
+2026-03-15 15:59:41,423  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 15:59:41,442  INFO  [OK] test_ad_mix.py — 7 properties → tests.
+2026-03-15 15:59:45,121  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 15:59:45,126  INFO  [OK] test_adjust_allocation.py — 7 properties → tests.
+2026-03-15 15:59:48,910  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 15:59:48,915  INFO  [OK] test_adjust_portfolio.py — 7 properties → tests.
+2026-03-15 15:59:52,797  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 15:59:52,802  INFO  [OK] test_adjust_queue.py — 7 properties → tests.
+2026-03-15 15:59:56,692  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 15:59:56,698  INFO  [OK] test_adjust_supply.py — 7 properties → tests.
+2026-03-15 16:00:00,480  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:00,483  INFO  [OK] test_allocate_bonus_cut.py — 7 properties → tests.
+2026-03-15 16:00:04,318  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:04,322  INFO  [OK] test_allocate_bounty_cut.py — 7 properties → tests.
+2026-03-15 16:00:08,060  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:08,064  INFO  [OK] test_allocate_budget_cut.py — 7 properties → tests.
+2026-03-15 16:00:11,846  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:11,850  INFO  [OK] test_allocate_pool_cut.py — 7 properties → tests.
+2026-03-15 16:00:15,358  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:15,362  INFO  [OK] test_allocate_prize_cut.py — 7 properties → tests.
+2026-03-15 16:00:18,974  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:18,978  INFO  [OK] test_api_rate_guard.py — 5 properties → tests.
+2026-03-15 16:00:22,106  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:22,110  INFO  [OK] test_attention_mask_merge.py — 5 properties → tests.
+2026-03-15 16:00:25,467  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:25,471  INFO  [OK] test_audit_window_filter.py — 5 properties → tests.
+2026-03-15 16:00:29,151  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:29,154  INFO  [OK] test_award_payout.py — 7 properties → tests.
+2026-03-15 16:00:31,231  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:00:31,232  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:00:35,569  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:35,571  INFO  [OK] test_backlog_rolling_avg.py — 6 properties → tests.
+2026-03-15 16:00:37,811  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:00:37,811  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:00:42,465  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:42,470  INFO  [OK] test_bandwidth_apportion.py — 7 properties → tests.
+2026-03-15 16:00:44,543  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:00:44,543  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:00:49,323  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:49,328  INFO  [OK] test_bandwidth_budgeter.py — 7 properties → tests.
+2026-03-15 16:00:51,403  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:00:51,403  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:00:56,298  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:00:56,300  INFO  [OK] test_bandwidth_rebalance.py — 7 properties → tests.
+2026-03-15 16:00:58,367  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:00:58,367  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:01,691  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:01,695  INFO  [OK] test_batch_rate.py — 5 properties → tests.
+2026-03-15 16:01:03,768  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:03,769  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:06,842  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:06,845  INFO  [OK] test_batch_tally.py — 5 properties → tests.
+2026-03-15 16:01:08,911  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:08,912  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:12,259  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:12,264  INFO  [OK] test_batchnorm_running_mean.py — 5 properties → tests.
+2026-03-15 16:01:14,335  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:14,336  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:01:19,121  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:19,125  INFO  [OK] test_bill_payout.py — 7 properties → tests.
+2026-03-15 16:01:21,255  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:21,256  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:24,839  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:24,844  INFO  [OK] test_billing_gate.py — 5 properties → tests.
+2026-03-15 16:01:26,914  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:26,916  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:30,076  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:30,079  INFO  [OK] test_blend_levels.py — 5 properties → tests.
+2026-03-15 16:01:32,188  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:32,188  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:01:36,367  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:36,421  INFO  [OK] test_blend_margins.py — 5 properties → tests.
+2026-03-15 16:01:38,493  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:38,494  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:41,624  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:41,630  INFO  [OK] test_blend_orders.py — 5 properties → tests.
+2026-03-15 16:01:43,704  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:43,705  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:01:46,945  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:46,950  INFO  [OK] test_blend_supplies.py — 5 properties → tests.
+2026-03-15 16:01:49,018  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:49,019  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:01:53,835  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:01:53,840  INFO  [OK] test_budget_budgeter.py — 7 properties → tests.
+2026-03-15 16:01:55,913  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:01:55,913  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:02:01,038  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:01,043  INFO  [OK] test_budget_mix.py — 7 properties → tests.
+2026-03-15 16:02:03,113  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:03,114  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:06,122  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:06,126  INFO  [OK] test_bump_click.py — 5 properties → tests.
+2026-03-15 16:02:08,201  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:08,202  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:11,241  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:11,245  INFO  [OK] test_bump_conversion.py — 5 properties → tests.
+2026-03-15 16:02:13,317  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:13,318  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:16,461  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:16,466  INFO  [OK] test_bump_job.py — 5 properties → tests.
+2026-03-15 16:02:18,543  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:18,544  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:21,603  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:21,607  INFO  [OK] test_bump_purchase.py — 5 properties → tests.
+2026-03-15 16:02:23,679  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:23,681  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:26,804  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:26,808  INFO  [OK] test_bump_refund.py — 5 properties → tests.
+2026-03-15 16:02:28,876  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:28,877  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:31,972  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:31,977  INFO  [OK] test_cache_entry_ttl.py — 5 properties → tests.
+2026-03-15 16:02:34,049  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:34,049  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:37,249  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:37,253  INFO  [OK] test_cached_inventory.py — 5 properties → tests.
+2026-03-15 16:02:39,328  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:39,329  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:42,880  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:42,884  INFO  [OK] test_cached_manifest.py — 5 properties → tests.
+2026-03-15 16:02:44,954  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:44,954  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:48,104  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:48,108  INFO  [OK] test_cached_metric.py — 5 properties → tests.
+2026-03-15 16:02:50,180  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:50,181  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:53,530  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:53,534  INFO  [OK] test_cached_preference.py — 5 properties → tests.
+2026-03-15 16:02:55,609  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:02:55,610  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:02:58,665  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:02:58,669  INFO  [OK] test_cached_route.py — 5 properties → tests.
+2026-03-15 16:03:00,740  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:00,740  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:03:04,232  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:04,237  INFO  [OK] test_cacheline_expiry.py — 5 properties → tests.
+2026-03-15 16:03:06,309  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:06,310  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:03:09,809  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:09,812  INFO  [OK] test_cacheline_refresh.py — 5 properties → tests.
+2026-03-15 16:03:11,878  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:11,879  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:03:15,546  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:15,551  INFO  [OK] test_calendar_slot_insert.py — 5 properties → tests.
+2026-03-15 16:03:17,621  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:17,621  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:03:23,061  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:23,064  INFO  [OK] test_calibrate_latency.py — 6 properties → tests.
+2026-03-15 16:03:25,293  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:25,294  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:03:30,522  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:30,526  INFO  [OK] test_calibrate_lift.py — 6 properties → tests.
+2026-03-15 16:03:32,618  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:32,618  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:03:37,859  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:37,865  INFO  [OK] test_calibrate_loss.py — 6 properties → tests.
+2026-03-15 16:03:39,932  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:39,933  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:03:45,137  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:45,142  INFO  [OK] test_calibrate_pressure.py — 6 properties → tests.
+2026-03-15 16:03:47,228  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:47,229  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:03:52,412  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:52,416  INFO  [OK] test_calibrate_quality.py — 6 properties → tests.
+2026-03-15 16:03:54,573  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:03:54,574  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:03:59,782  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:03:59,786  INFO  [OK] test_calibrate_score.py — 6 properties → tests.
+2026-03-15 16:04:01,915  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:01,916  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:04:07,157  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:07,162  INFO  [OK] test_calibrate_trend.py — 6 properties → tests.
+2026-03-15 16:04:09,249  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:09,250  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:04:12,337  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:12,342  INFO  [OK] test_catalog_cache.py — 5 properties → tests.
+2026-03-15 16:04:14,491  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:14,491  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:04:18,109  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:18,112  INFO  [OK] test_checkout_rate.py — 5 properties → tests.
+2026-03-15 16:04:20,568  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:20,569  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:04:25,483  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:25,488  INFO  [OK] test_cluster_rebalance_weights.py — 7 properties → tests.
+2026-03-15 16:04:27,605  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:27,606  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:04:31,937  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:31,941  INFO  [OK] test_combine_depths.py — 5 properties → tests.
+2026-03-15 16:04:34,015  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:34,017  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:04:37,158  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:37,162  INFO  [OK] test_combine_offsets.py — 5 properties → tests.
+2026-03-15 16:04:39,235  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:39,235  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:04:43,311  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:43,315  INFO  [OK] test_combine_requests.py — 5 properties → tests.
+2026-03-15 16:04:45,449  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:45,449  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:04:48,521  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:48,524  INFO  [OK] test_combine_responses.py — 5 properties → tests.
+2026-03-15 16:04:50,639  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:50,640  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:04:53,744  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:04:53,747  INFO  [OK] test_combine_scores.py — 5 properties → tests.
+2026-03-15 16:04:55,814  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:04:55,815  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:00,810  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:00,814  INFO  [OK] test_confidence_trendline.py — 6 properties → tests.
+2026-03-15 16:05:02,882  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:02,883  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:05:06,033  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:06,036  INFO  [OK] test_config_expiry.py — 5 properties → tests.
+2026-03-15 16:05:08,108  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:08,108  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:12,896  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:12,901  INFO  [OK] test_config_interpolate.py — 6 properties → tests.
+2026-03-15 16:05:15,052  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:15,052  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:19,959  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:19,962  INFO  [OK] test_cost_trendline.py — 6 properties → tests.
+2026-03-15 16:05:22,110  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:22,111  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:26,952  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:26,956  INFO  [OK] test_coupons_apportion.py — 7 properties → tests.
+2026-03-15 16:05:29,026  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:29,027  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:33,988  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:33,992  INFO  [OK] test_coverage_interp.py — 6 properties → tests.
+2026-03-15 16:05:36,074  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:36,075  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:40,753  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:40,757  INFO  [OK] test_cpu_allocator.py — 7 properties → tests.
+2026-03-15 16:05:42,830  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:42,832  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:47,299  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:47,303  INFO  [OK] test_credit_share.py — 7 properties → tests.
+2026-03-15 16:05:49,382  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:49,382  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:05:54,307  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:05:54,311  INFO  [OK] test_credits_allocator.py — 7 properties → tests.
+2026-03-15 16:05:56,386  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:05:56,386  INFO  Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-03-15 16:06:00,713  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:06:00,716  INFO  [OK] test_dataloader_shard_merge.py — 5 properties → tests.
+2026-03-15 16:06:02,785  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:06:02,788  WARNING  [demand_curve] Rate limited. Waiting 30s...
+2026-03-15 16:06:33,107  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:06:33,108  WARNING  [demand_curve] Rate limited. Waiting 60s...
+2026-03-15 16:07:33,328  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:07:33,331  WARNING  [demand_curve] Rate limited. Waiting 90s...
+2026-03-15 16:09:03,333  ERROR  [FAIL] demand_curve — all attempts failed.
+2026-03-15 16:09:03,456  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:09:03,457  WARNING  [demand_forecast_curve] Rate limited. Waiting 30s...
+2026-03-15 16:09:33,633  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:09:33,634  WARNING  [demand_forecast_curve] Rate limited. Waiting 60s...
+2026-03-15 16:10:33,865  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:10:33,867  WARNING  [demand_forecast_curve] Rate limited. Waiting 90s...
+2026-03-15 16:12:03,872  ERROR  [FAIL] demand_forecast_curve — all attempts failed.
+2026-03-15 16:12:04,550  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:12:04,551  WARNING  [demands_union] Rate limited. Waiting 30s...
+2026-03-15 16:12:34,673  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:12:34,674  WARNING  [demands_union] Rate limited. Waiting 60s...
+2026-03-15 16:13:34,803  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:13:34,804  WARNING  [demands_union] Rate limited. Waiting 90s...
+2026-03-15 16:15:04,804  ERROR  [FAIL] demands_union — all attempts failed.
+2026-03-15 16:15:04,955  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:15:04,956  WARNING  [divide_coupon] Rate limited. Waiting 30s...
+2026-03-15 16:15:35,149  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:15:35,150  WARNING  [divide_coupon] Rate limited. Waiting 60s...
+2026-03-15 16:17:26,217  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:17:26,220  WARNING  [divide_coupon] Rate limited. Waiting 90s...
+2026-03-15 16:18:56,223  ERROR  [FAIL] divide_coupon — all attempts failed.
+2026-03-15 16:18:56,386  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:18:56,387  INFO  Retrying request to /openai/v1/chat/completions in 16.000000 seconds
+2026-03-15 16:19:13,897  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:19:13,903  INFO  [OK] test_divide_refund.py — 7 properties → tests.
+2026-03-15 16:19:15,996  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:19:15,997  WARNING  [donation_share] Rate limited. Waiting 30s...
+2026-03-15 16:19:46,138  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:19:46,140  WARNING  [donation_share] Rate limited. Waiting 60s...
+2026-03-15 16:20:46,407  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:20:46,408  WARNING  [donation_share] Rate limited. Waiting 90s...
+2026-03-15 16:22:16,411  ERROR  [FAIL] donation_share — all attempts failed.
+2026-03-15 16:22:16,593  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:22:16,594  WARNING  [download_rate] Rate limited. Waiting 30s...
+2026-03-15 16:22:46,706  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:22:46,708  WARNING  [download_rate] Rate limited. Waiting 60s...
+2026-03-15 16:23:46,890  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:23:46,892  WARNING  [download_rate] Rate limited. Waiting 90s...
+2026-03-15 16:25:16,892  ERROR  [FAIL] download_rate — all attempts failed.
+2026-03-15 16:25:17,075  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:25:17,076  WARNING  [downtime_booking] Rate limited. Waiting 30s...
+2026-03-15 16:25:47,213  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:25:47,214  WARNING  [downtime_booking] Rate limited. Waiting 60s...
+2026-03-15 16:26:47,355  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:26:47,356  WARNING  [downtime_booking] Rate limited. Waiting 90s...
+2026-03-15 16:28:17,355  ERROR  [FAIL] downtime_booking — all attempts failed.
+2026-03-15 16:28:17,471  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:28:17,472  WARNING  [draft_cache] Rate limited. Waiting 30s...
+2026-03-15 16:28:47,621  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:28:47,623  INFO  Retrying request to /openai/v1/chat/completions in 51.000000 seconds
+2026-03-15 16:29:39,756  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:29:39,762  INFO  [OK] test_draft_cache.py — 5 properties → tests.
+2026-03-15 16:29:41,833  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:29:41,833  WARNING  [email_send_quota] Rate limited. Waiting 30s...
+2026-03-15 16:30:11,976  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:30:11,978  WARNING  [email_send_quota] Rate limited. Waiting 60s...
+2026-03-15 16:31:12,167  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:31:12,168  WARNING  [email_send_quota] Rate limited. Waiting 90s...
+2026-03-15 16:32:42,171  ERROR  [FAIL] email_send_quota — all attempts failed.
+2026-03-15 16:32:42,329  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:32:42,330  WARNING  [embedding_lookup_cache] Rate limited. Waiting 30s...
+2026-03-15 16:33:12,457  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:33:12,458  WARNING  [embedding_lookup_cache] Rate limited. Waiting 60s...
+2026-03-15 16:34:12,606  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:34:12,607  WARNING  [embedding_lookup_cache] Rate limited. Waiting 90s...
+2026-03-15 16:35:42,611  ERROR  [FAIL] embedding_lookup_cache — all attempts failed.
+2026-03-15 16:35:42,736  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:35:42,737  WARNING  [energy_window_avg] Rate limited. Waiting 30s...
+2026-03-15 16:36:13,035  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:36:13,036  WARNING  [energy_window_avg] Rate limited. Waiting 60s...
+2026-03-15 16:37:13,177  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:37:13,178  WARNING  [energy_window_avg] Rate limited. Waiting 90s...
+2026-03-15 16:38:43,194  ERROR  [FAIL] energy_window_avg — all attempts failed.
+2026-03-15 16:38:43,387  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:38:43,388  WARNING  [error_meter] Rate limited. Waiting 30s...
+2026-03-15 16:39:13,530  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:39:13,533  WARNING  [error_meter] Rate limited. Waiting 60s...
+2026-03-15 16:40:13,650  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:40:13,651  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:40:15,668  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:40:15,715  INFO  [OK] test_error_meter.py — 5 properties → tests.
+2026-03-15 16:40:17,783  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:40:17,784  WARNING  [estimate_reliability] Rate limited. Waiting 30s...
+2026-03-15 16:40:47,961  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:40:47,962  WARNING  [estimate_reliability] Rate limited. Waiting 60s...
+2026-03-15 16:41:48,115  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:41:48,116  WARNING  [estimate_reliability] Rate limited. Waiting 90s...
+2026-03-15 16:43:18,120  ERROR  [FAIL] estimate_reliability — all attempts failed.
+2026-03-15 16:43:18,361  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:43:18,362  WARNING  [estimate_supply] Rate limited. Waiting 30s...
+2026-03-15 16:43:49,166  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:43:49,168  WARNING  [estimate_supply] Rate limited. Waiting 60s...
+2026-03-15 16:44:49,433  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:44:49,434  WARNING  [estimate_supply] Rate limited. Waiting 90s...
+2026-03-15 16:46:19,439  ERROR  [FAIL] estimate_supply — all attempts failed.
+2026-03-15 16:46:19,621  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:46:19,623  WARNING  [estimate_temperature] Rate limited. Waiting 30s...
+2026-03-15 16:47:17,938  INFO  Loaded properties for 250 programs.
+2026-03-15 16:47:17,958  INFO  Using model: llama-3.1-8b-instant
+2026-03-15 16:47:17,960  INFO  Will generate tests for 250 programs.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_ad_mix.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_adjust_allocation.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_adjust_portfolio.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_adjust_queue.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_adjust_supply.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_allocate_bonus_cut.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_allocate_bounty_cut.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_allocate_budget_cut.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_allocate_pool_cut.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_allocate_prize_cut.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_api_rate_guard.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_attention_mask_merge.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_audit_window_filter.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_award_payout.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_backlog_rolling_avg.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_bandwidth_apportion.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_bandwidth_budgeter.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_bandwidth_rebalance.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_batch_rate.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_batch_tally.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_batchnorm_running_mean.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_bill_payout.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_billing_gate.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_blend_levels.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_blend_margins.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_blend_orders.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_blend_supplies.py — already generated.
+2026-03-15 16:47:17,967  INFO  [SKIP] test_budget_budgeter.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_budget_mix.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_bump_click.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_bump_conversion.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_bump_job.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_bump_purchase.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_bump_refund.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cache_entry_ttl.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cached_inventory.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cached_manifest.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cached_metric.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cached_preference.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cached_route.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cacheline_expiry.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cacheline_refresh.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calendar_slot_insert.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_latency.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_lift.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_loss.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_pressure.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_quality.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_score.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_calibrate_trend.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_catalog_cache.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_checkout_rate.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cluster_rebalance_weights.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_combine_depths.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_combine_offsets.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_combine_requests.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_combine_responses.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_combine_scores.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_confidence_trendline.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_config_expiry.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_config_interpolate.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cost_trendline.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_coupons_apportion.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_coverage_interp.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_cpu_allocator.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_credit_share.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_credits_allocator.py — already generated.
+2026-03-15 16:47:17,968  INFO  [SKIP] test_dataloader_shard_merge.py — already generated.
+2026-03-15 16:47:19,402  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:47:19,419  INFO  [OK] test_demand_curve.py — 6 properties → tests.
+2026-03-15 16:47:28,804  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:47:28,809  INFO  [OK] test_demand_forecast_curve.py — 6 properties → tests.
+2026-03-15 16:47:38,102  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:47:38,106  INFO  [OK] test_demands_union.py — 5 properties → tests.
+2026-03-15 16:47:47,142  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:47:47,146  INFO  [OK] test_divide_coupon.py — 7 properties → tests.
+2026-03-15 16:47:55,148  INFO  [SKIP] test_divide_refund.py — already generated.
+2026-03-15 16:47:56,134  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:47:56,138  INFO  [OK] test_donation_share.py — 7 properties → tests.
+2026-03-15 16:48:05,116  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:48:05,120  INFO  [OK] test_download_rate.py — 5 properties → tests.
+2026-03-15 16:48:14,276  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:48:14,281  INFO  [OK] test_downtime_booking.py — 5 properties → tests.
+2026-03-15 16:48:22,286  INFO  [SKIP] test_draft_cache.py — already generated.
+2026-03-15 16:48:23,052  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:48:23,056  INFO  [OK] test_email_send_quota.py — 5 properties → tests.
+2026-03-15 16:48:31,881  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:48:31,886  INFO  [OK] test_embedding_lookup_cache.py — 5 properties → tests.
+2026-03-15 16:48:40,057  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:48:40,058  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:48:41,939  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:48:41,950  INFO  [OK] test_energy_window_avg.py — 6 properties → tests.
+2026-03-15 16:48:49,956  INFO  [SKIP] test_error_meter.py — already generated.
+2026-03-15 16:48:50,134  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:48:50,135  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:48:53,518  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:48:53,523  INFO  [OK] test_estimate_reliability.py — 6 properties → tests.
+2026-03-15 16:49:01,699  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:49:01,700  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:49:04,965  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:49:04,969  INFO  [OK] test_estimate_supply.py — 6 properties → tests.
+2026-03-15 16:49:13,212  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:49:13,213  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:49:15,358  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:49:15,363  INFO  [OK] test_estimate_temperature.py — 6 properties → tests.
+2026-03-15 16:49:24,319  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:49:24,324  INFO  [OK] test_event_gate.py — 5 properties → tests.
+2026-03-15 16:49:33,215  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:49:33,218  INFO  [OK] test_feature_cache.py — 5 properties → tests.
+2026-03-15 16:49:41,956  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:49:41,960  INFO  [OK] test_feature_flag_rollout.py — 5 properties → tests.
+2026-03-15 16:49:50,142  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:49:50,143  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:49:52,067  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:49:52,072  INFO  [OK] test_fee_splitter.py — 7 properties → tests.
+2026-03-15 16:50:02,301  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:50:02,302  WARNING  [test_file_chunk_stitch.py] Syntax error in generated test: '(' was never closed (test_file_chunk_stitch.py, line 177)
+2026-03-15 16:50:02,302  WARNING  [file_chunk_stitch] Saving despite syntax error for manual review.
+2026-03-15 16:50:02,303  INFO  [OK] test_file_chunk_stitch.py — 4 properties → tests.
+2026-03-15 16:50:10,448  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:50:10,449  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:50:12,341  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:50:12,343  INFO  [OK] test_fuel_moving_mean.py — 6 properties → tests.
+2026-03-15 16:50:20,459  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:50:20,461  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:50:23,654  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:50:23,657  INFO  [OK] test_gain_trendline.py — 6 properties → tests.
+2026-03-15 16:50:32,615  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:50:32,619  INFO  [OK] test_gpu_memory_pool.py — 5 properties → tests.
+2026-03-15 16:50:40,787  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:50:40,789  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:50:42,703  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:50:42,707  INFO  [OK] test_grades_union.py — 5 properties → tests.
+2026-03-15 16:50:51,768  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:50:51,772  INFO  [OK] test_gradient_clip_budget.py — 5 properties → tests.
+2026-03-15 16:50:59,877  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:50:59,878  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:51:01,939  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:01,943  INFO  [OK] test_grant_share.py — 7 properties → tests.
+2026-03-15 16:51:10,148  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:51:10,149  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:51:13,269  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:13,274  INFO  [OK] test_growth_trendline.py — 6 properties → tests.
+2026-03-15 16:51:22,281  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:22,284  INFO  [OK] test_guard_email.py — 5 properties → tests.
+2026-03-15 16:51:31,119  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:31,123  INFO  [OK] test_guard_search.py — 5 properties → tests.
+2026-03-15 16:51:40,163  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:40,165  INFO  [OK] test_guard_write.py — 5 properties → tests.
+2026-03-15 16:51:49,211  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:49,215  INFO  [OK] test_heartbeat_throttle.py — 5 properties → tests.
+2026-03-15 16:51:57,397  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:51:57,398  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:51:59,117  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:51:59,122  INFO  [OK] test_histogram_bucket_merge.py — 5 properties → tests.
+2026-03-15 16:52:08,053  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:52:08,059  INFO  [OK] test_ids_merge.py — 5 properties → tests.
+2026-03-15 16:52:17,427  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:52:17,431  INFO  [OK] test_inspection_booking.py — 5 properties → tests.
+2026-03-15 16:52:26,380  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:52:26,385  INFO  [OK] test_invoice_merge_stream.py — 5 properties → tests.
+2026-03-15 16:52:35,297  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:52:35,302  INFO  [OK] test_invoice_meter.py — 5 properties → tests.
+2026-03-15 16:52:43,957  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:52:43,963  INFO  [OK] test_job_queue_priority.py — 4 properties → tests.
+2026-03-15 16:52:52,800  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:52:52,806  INFO  [OK] test_kv_snapshot_reader.py — 5 properties → tests.
+2026-03-15 16:53:00,972  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:53:00,973  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:53:02,925  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:02,930  INFO  [OK] test_latencies_merge.py — 5 properties → tests.
+2026-03-15 16:53:11,085  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:53:11,087  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:53:13,177  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:13,182  INFO  [OK] test_latency_rolling_avg.py — 6 properties → tests.
+2026-03-15 16:53:23,699  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:23,704  WARNING  [test_ledger_balance_rollup.py] Syntax error in generated test: '(' was never closed (test_ledger_balance_rollup.py, line 143)
+2026-03-15 16:53:23,704  WARNING  [ledger_balance_rollup] Saving despite syntax error for manual review.
+2026-03-15 16:53:23,705  INFO  [OK] test_ledger_balance_rollup.py — 5 properties → tests.
+2026-03-15 16:53:32,747  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:32,752  INFO  [OK] test_limit_api.py — 5 properties → tests.
+2026-03-15 16:53:41,926  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:41,932  INFO  [OK] test_limit_job.py — 5 properties → tests.
+2026-03-15 16:53:50,861  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:50,867  INFO  [OK] test_limit_message.py — 5 properties → tests.
+2026-03-15 16:53:59,771  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:53:59,775  INFO  [OK] test_limit_ping.py — 5 properties → tests.
+2026-03-15 16:54:08,770  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:54:08,777  INFO  [OK] test_limit_query.py — 5 properties → tests.
+2026-03-15 16:54:17,617  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:54:17,622  INFO  [OK] test_limit_sensor.py — 5 properties → tests.
+2026-03-15 16:54:25,813  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:54:25,814  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:54:27,823  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:54:27,830  INFO  [OK] test_load_mix.py — 7 properties → tests.
+2026-03-15 16:54:35,968  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:54:35,969  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:54:37,855  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:54:37,864  INFO  [OK] test_load_rolling_avg.py — 6 properties → tests.
+2026-03-15 16:54:46,791  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:54:46,796  INFO  [OK] test_log_sampling_decider.py — 5 properties → tests.
+2026-03-15 16:54:55,777  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:54:55,814  INFO  [OK] test_login_tally.py — 5 properties → tests.
+2026-03-15 16:55:04,833  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:55:04,837  INFO  [OK] test_login_throttle.py — 5 properties → tests.
+2026-03-15 16:55:13,033  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:55:13,033  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:55:14,927  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:55:14,929  INFO  [OK] test_lr_warmup_schedule.py — 6 properties → tests.
+2026-03-15 16:55:23,838  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:55:23,842  INFO  [OK] test_lru_evictor.py — 5 properties → tests.
+2026-03-15 16:55:32,751  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:55:32,758  INFO  [OK] test_machine_booking.py — 5 properties → tests.
+2026-03-15 16:55:41,652  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:55:41,656  INFO  [OK] test_maintenance_booking.py — 5 properties → tests.
+2026-03-15 16:55:49,811  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:55:49,812  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:55:51,985  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:55:51,991  INFO  [OK] test_memory_moving_mean.py — 6 properties → tests.
+2026-03-15 16:56:02,337  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:56:02,347  WARNING  [test_message_counter.py] Syntax error in generated test: invalid syntax (test_message_counter.py, line 179)
+2026-03-15 16:56:02,347  WARNING  [message_counter] Saving despite syntax error for manual review.
+2026-03-15 16:56:02,348  INFO  [OK] test_message_counter.py — 5 properties → tests.
+2026-03-15 16:56:10,469  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:56:10,469  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:56:13,194  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:56:13,199  INFO  [OK] test_metric_rolling_avg.py — 6 properties → tests.
+2026-03-15 16:56:21,351  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:56:21,352  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:56:23,575  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:56:23,580  INFO  [OK] test_model_confidence_clamp.py — 6 properties → tests.
+2026-03-15 16:56:32,551  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:56:32,556  INFO  [OK] test_notification_gate.py — 5 properties → tests.
+2026-03-15 16:56:41,286  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:56:41,291  INFO  [OK] test_offer_expiry.py — 5 properties → tests.
+2026-03-15 16:56:49,952  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:56:49,956  INFO  [OK] test_optimizer_step_guard.py — 5 properties → tests.
+2026-03-15 16:56:58,126  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:56:58,127  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:57:00,295  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:00,300  INFO  [OK] test_packets_window_avg.py — 6 properties → tests.
+2026-03-15 16:57:10,200  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:10,206  INFO  [OK] test_pages_union.py — 5 properties → tests.
+2026-03-15 16:57:18,357  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:57:18,358  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:57:20,340  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:20,365  INFO  [OK] test_payment_payout.py — 7 properties → tests.
+2026-03-15 16:57:28,554  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:57:28,555  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:57:30,506  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:30,510  INFO  [OK] test_payment_split_rebate.py — 7 properties → tests.
+2026-03-15 16:57:39,428  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:39,434  INFO  [OK] test_percentile_estimator.py — 5 properties → tests.
+2026-03-15 16:57:48,421  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:48,425  INFO  [OK] test_plan_appointment_slot.py — 5 properties → tests.
+2026-03-15 16:57:57,333  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:57:57,338  INFO  [OK] test_plan_conference_slot.py — 5 properties → tests.
+2026-03-15 16:58:06,137  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:58:06,142  INFO  [OK] test_plan_delivery_slot.py — 5 properties → tests.
+2026-03-15 16:58:15,499  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:58:15,503  INFO  [OK] test_plan_desk_slot.py — 5 properties → tests.
+2026-03-15 16:58:23,714  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:58:23,715  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:58:26,790  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:58:26,795  INFO  [OK] test_plan_jobs_share.py — 7 properties → tests.
+2026-03-15 16:58:35,831  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:58:35,832  INFO  [OK] test_plan_memo.py — 5 properties → tests.
+2026-03-15 16:58:44,005  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:58:44,006  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:58:45,872  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:58:45,874  INFO  [OK] test_plan_points_share.py — 7 properties → tests.
+2026-03-15 16:58:54,024  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:58:54,025  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:58:57,278  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:58:57,284  INFO  [OK] test_plan_seats_share.py — 7 properties → tests.
+2026-03-15 16:59:05,422  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:59:05,424  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 16:59:08,598  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:59:08,603  INFO  [OK] test_plan_tickets_share.py — 7 properties → tests.
+2026-03-15 16:59:17,457  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:59:17,464  INFO  [OK] test_plan_upgrade_slot.py — 5 properties → tests.
+2026-03-15 16:59:26,326  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:59:26,330  INFO  [OK] test_prediction_cache.py — 5 properties → tests.
+2026-03-15 16:59:35,210  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:59:35,214  INFO  [OK] test_price_cache.py — 5 properties → tests.
+2026-03-15 16:59:44,395  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:59:44,400  INFO  [OK] test_prices_stream.py — 5 properties → tests.
+2026-03-15 16:59:52,614  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 16:59:52,616  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 16:59:54,781  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 16:59:54,819  INFO  [OK] test_priority_mix.py — 7 properties → tests.
+2026-03-15 17:00:03,079  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:00:03,080  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:00:05,371  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:00:05,376  INFO  [OK] test_probability_curve.py — 6 properties → tests.
+2026-03-15 17:00:13,623  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:00:13,624  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:00:15,823  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:00:15,827  INFO  [OK] test_probability_rebalance.py — 7 properties → tests.
+2026-03-15 17:00:24,661  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:00:24,667  INFO  [OK] test_profile_expiry.py — 5 properties → tests.
+2026-03-15 17:00:32,794  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:00:32,794  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:00:34,744  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:00:34,748  INFO  [OK] test_queue_window_avg.py — 6 properties → tests.
+2026-03-15 17:00:42,971  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:00:42,972  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:00:44,993  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:00:44,998  INFO  [OK] test_quota_allocator_service.py — 7 properties → tests.
+2026-03-15 17:00:53,191  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:00:53,192  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:00:57,012  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:00:57,018  INFO  [OK] test_quota_for_capacity.py — 7 properties → tests.
+2026-03-15 17:01:05,170  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:01:05,171  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:01:08,227  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:01:08,233  INFO  [OK] test_quota_for_fuel.py — 7 properties → tests.
+2026-03-15 17:01:16,484  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:01:16,485  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:01:18,524  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:01:18,530  INFO  [OK] test_quota_for_inventory.py — 7 properties → tests.
+2026-03-15 17:01:26,717  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:01:26,718  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:01:29,666  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:01:29,671  INFO  [OK] test_quota_for_memory.py — 7 properties → tests.
+2026-03-15 17:01:37,788  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:01:37,789  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:01:40,895  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:01:40,900  INFO  [OK] test_quota_for_storage.py — 7 properties → tests.
+2026-03-15 17:01:49,877  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:01:49,881  INFO  [OK] test_quote_memo.py — 5 properties → tests.
+2026-03-15 17:01:58,055  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:01:58,056  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:02:00,454  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:02:00,458  INFO  [OK] test_rating_curve.py — 6 properties → tests.
+2026-03-15 17:03:10,277  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:03:10,291  INFO  [OK] test_read_throttle.py — 5 properties → tests.
+2026-03-15 17:03:19,606  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:03:19,612  INFO  [OK] test_realign_cache.py — 7 properties → tests.
+2026-03-15 17:03:28,830  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:03:28,835  INFO  [OK] test_realign_power.py — 7 properties → tests.
+2026-03-15 17:03:37,880  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:03:37,886  INFO  [OK] test_realign_replica.py — 7 properties → tests.
+2026-03-15 17:03:46,950  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:03:46,951  INFO  [OK] test_rebate_splitter.py — 7 properties → tests.
+2026-03-15 17:03:55,960  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:03:55,965  INFO  [OK] test_redis_like_expiry.py — 5 properties → tests.
+2026-03-15 17:04:04,982  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:04,989  INFO  [OK] test_rent_splitter.py — 7 properties → tests.
+2026-03-15 17:04:14,046  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:14,047  INFO  [OK] test_replica_sync_offsets.py — 5 properties → tests.
+2026-03-15 17:04:23,208  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:23,213  INFO  [OK] test_request_token_bucket.py — 5 properties → tests.
+2026-03-15 17:04:32,265  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:32,270  INFO  [OK] test_reservation_booking.py — 5 properties → tests.
+2026-03-15 17:04:41,217  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:41,275  INFO  [OK] test_reservation_overlap_check.py — 5 properties → tests.
+2026-03-15 17:04:50,172  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:50,178  INFO  [OK] test_reserve_band.py — 5 properties → tests.
+2026-03-15 17:04:59,141  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:04:59,145  INFO  [OK] test_reserve_lane.py — 5 properties → tests.
+2026-03-15 17:05:08,015  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:05:08,019  INFO  [OK] test_reserve_slot.py — 5 properties → tests.
+2026-03-15 17:05:16,871  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:05:16,877  INFO  [OK] test_retry_backoff_window.py — 5 properties → tests.
+2026-03-15 17:05:25,864  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:05:25,868  INFO  [OK] test_retry_tally.py — 5 properties → tests.
+2026-03-15 17:05:34,027  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:05:34,028  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:05:36,001  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:05:36,006  INFO  [OK] test_revenue_share.py — 7 properties → tests.
+2026-03-15 17:05:44,148  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:05:44,149  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:05:46,037  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:05:46,042  INFO  [OK] test_rolling_errors.py — 6 properties → tests.
+2026-03-15 17:05:54,164  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:05:54,165  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:05:56,276  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:05:56,281  INFO  [OK] test_rolling_requests.py — 6 properties → tests.
+2026-03-15 17:06:04,402  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:06:04,403  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:06:06,515  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:06:06,520  INFO  [OK] test_rolling_retries.py — 6 properties → tests.
+2026-03-15 17:06:14,769  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:06:14,770  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:06:16,755  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:06:16,760  INFO  [OK] test_rolling_usage.py — 6 properties → tests.
+2026-03-15 17:06:25,893  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:06:25,896  INFO  [OK] test_room_reservation.py — 5 properties → tests.
+2026-03-15 17:06:34,031  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:06:34,032  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:06:36,928  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:06:36,933  INFO  [OK] test_royalty_payout.py — 7 properties → tests.
+2026-03-15 17:06:45,068  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:06:45,070  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:06:47,476  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:06:47,483  INFO  [OK] test_sales_window_avg.py — 6 properties → tests.
+2026-03-15 17:06:56,360  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:06:56,364  INFO  [OK] test_schedule_call.py — 5 properties → tests.
+2026-03-15 17:07:05,201  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:07:05,211  WARNING  [test_schedule_car.py] Syntax error in generated test: unmatched ')' (test_schedule_car.py, line 29)
+2026-03-15 17:07:05,211  WARNING  [schedule_car] Saving despite syntax error for manual review.
+2026-03-15 17:07:05,212  INFO  [OK] test_schedule_car.py — 5 properties → tests.
+2026-03-15 17:07:14,146  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:07:14,151  INFO  [OK] test_schedule_demo.py — 5 properties → tests.
+2026-03-15 17:07:22,967  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:07:22,971  INFO  [OK] test_schedule_pickup.py — 5 properties → tests.
+2026-03-15 17:07:31,124  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:07:31,125  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:07:33,060  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:07:33,066  INFO  [OK] test_schedule_shift_allocator.py — 7 properties → tests.
+2026-03-15 17:07:42,259  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:07:42,262  INFO  [OK] test_schedule_training.py — 5 properties → tests.
+2026-03-15 17:07:51,521  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:07:51,527  INFO  [OK] test_schedule_window.py — 5 properties → tests.
+2026-03-15 17:07:59,671  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:07:59,672  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:08:02,636  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:08:02,641  INFO  [OK] test_scores_apportion.py — 7 properties → tests.
+2026-03-15 17:08:11,507  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:08:11,511  INFO  [OK] test_search_result_pager.py — 5 properties → tests.
+2026-03-15 17:08:19,721  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:08:19,722  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:08:21,977  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:08:21,981  INFO  [OK] test_sensor_window_avg.py — 6 properties → tests.
+2026-03-15 17:08:31,719  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:08:31,723  INFO  [OK] test_session_memo.py — 5 properties → tests.
+2026-03-15 17:08:40,527  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:08:40,531  INFO  [OK] test_shard_assignment.py — 5 properties → tests.
+2026-03-15 17:08:48,683  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:08:48,684  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:08:51,717  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:08:51,722  INFO  [OK] test_shares_apportion.py — 7 properties → tests.
+2026-03-15 17:08:59,881  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:08:59,883  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:09:02,028  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:09:02,032  INFO  [OK] test_shift_demand.py — 7 properties → tests.
+2026-03-15 17:09:10,197  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:09:10,197  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:09:12,122  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:09:12,129  INFO  [OK] test_shift_feature.py — 7 properties → tests.
+2026-03-15 17:09:20,271  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:09:20,273  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:09:22,281  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:09:22,288  INFO  [OK] test_shift_risk.py — 7 properties → tests.
+2026-03-15 17:09:30,464  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:09:30,465  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:09:32,491  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:09:32,500  INFO  [OK] test_shift_traffic.py — 7 properties → tests.
+2026-03-15 17:09:40,640  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:09:40,642  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:09:42,678  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:09:42,682  INFO  [OK] test_shift_trust.py — 7 properties → tests.
+2026-03-15 17:09:50,839  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:09:50,840  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:09:52,706  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:09:52,713  INFO  [OK] test_shift_weight.py — 7 properties → tests.
+2026-03-15 17:10:01,622  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:10:01,629  INFO  [OK] test_signals_stream.py — 5 properties → tests.
+2026-03-15 17:10:09,757  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:10:09,757  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:10:12,989  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:10:12,993  INFO  [OK] test_slots_apportion.py — 7 properties → tests.
+2026-03-15 17:10:21,137  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:10:21,138  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:10:23,027  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:10:23,033  INFO  [OK] test_smooth_clicks.py — 6 properties → tests.
+2026-03-15 17:10:31,319  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:10:31,321  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:10:33,264  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:10:33,269  INFO  [OK] test_smooth_cpu.py — 6 properties → tests.
+2026-03-15 17:10:41,459  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:10:41,459  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:10:43,403  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:10:43,408  INFO  [OK] test_smooth_pressure.py — 6 properties → tests.
+2026-03-15 17:10:51,527  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:10:51,528  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:10:53,540  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:10:53,544  INFO  [OK] test_smooth_throughput.py — 6 properties → tests.
+2026-03-15 17:11:01,694  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:11:01,695  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:11:04,946  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:11:04,952  INFO  [OK] test_speed_trendline.py — 6 properties → tests.
+2026-03-15 17:11:13,100  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:11:13,101  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:11:15,148  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:11:15,152  INFO  [OK] test_storage_mix.py — 7 properties → tests.
+2026-03-15 17:11:23,317  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:11:23,317  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:11:25,385  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:11:25,390  INFO  [OK] test_storage_quota_split.py — 7 properties → tests.
+2026-03-15 17:11:34,308  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:11:34,315  INFO  [OK] test_stream_joiner.py — 5 properties → tests.
+2026-03-15 17:11:42,472  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:11:42,473  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:11:45,455  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:11:45,461  INFO  [OK] test_subsidy_payout.py — 7 properties → tests.
+2026-03-15 17:11:54,363  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:11:54,366  INFO  [OK] test_summary_memo.py — 5 properties → tests.
+2026-03-15 17:12:03,365  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:12:03,369  INFO  [OK] test_task_tally.py — 5 properties → tests.
+2026-03-15 17:12:12,284  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:12:12,288  INFO  [OK] test_task_throttle.py — 5 properties → tests.
+2026-03-15 17:12:20,463  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:12:20,463  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:12:22,363  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:12:22,394  INFO  [OK] test_tasks_allocator.py — 7 properties → tests.
+2026-03-15 17:12:30,546  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:12:30,547  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:12:32,457  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:12:32,458  INFO  [OK] test_temperature_window_avg.py — 6 properties → tests.
+2026-03-15 17:12:41,280  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:12:41,285  INFO  [OK] test_tensor_slice_pad.py — 5 properties → tests.
+2026-03-15 17:12:49,490  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:12:49,491  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:12:51,603  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:12:51,609  INFO  [OK] test_throughput_trendline.py — 6 properties → tests.
+2026-03-15 17:13:00,616  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:00,621  INFO  [OK] test_tiers_stream.py — 5 properties → tests.
+2026-03-15 17:13:10,993  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:10,997  WARNING  [test_time_range_filter.py] Syntax error in generated test: '(' was never closed (test_time_range_filter.py, line 176)
+2026-03-15 17:13:10,997  WARNING  [time_range_filter] Saving despite syntax error for manual review.
+2026-03-15 17:13:10,998  INFO  [OK] test_time_range_filter.py — 5 properties → tests.
+2026-03-15 17:13:20,173  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:20,179  INFO  [OK] test_timestamps_stream.py — 5 properties → tests.
+2026-03-15 17:13:28,419  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:13:28,420  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:13:30,385  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:30,390  INFO  [OK] test_tip_share.py — 7 properties → tests.
+2026-03-15 17:13:39,326  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:39,329  INFO  [OK] test_token_cache.py — 5 properties → tests.
+2026-03-15 17:13:48,131  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:48,136  INFO  [OK] test_token_expiry_check.py — 5 properties → tests.
+2026-03-15 17:13:56,869  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:13:56,875  INFO  [OK] test_track_api.py — 5 properties → tests.
+2026-03-15 17:14:05,805  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:05,810  INFO  [OK] test_track_build.py — 5 properties → tests.
+2026-03-15 17:14:14,677  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:14,682  INFO  [OK] test_track_delivery.py — 5 properties → tests.
+2026-03-15 17:14:23,558  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:23,562  INFO  [OK] test_track_deployment.py — 5 properties → tests.
+2026-03-15 17:14:32,379  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:32,384  INFO  [OK] test_track_logout.py — 5 properties → tests.
+2026-03-15 17:14:41,155  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:41,161  INFO  [OK] test_track_release.py — 5 properties → tests.
+2026-03-15 17:14:50,134  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:50,139  INFO  [OK] test_traffic_shaping_gate.py — 5 properties → tests.
+2026-03-15 17:14:58,888  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:14:58,892  INFO  [OK] test_ttl_snapshot_store.py — 5 properties → tests.
+2026-03-15 17:15:07,072  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:15:07,073  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:15:09,066  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:15:09,071  INFO  [OK] test_txn_dedup_merge.py — 5 properties → tests.
+2026-03-15 17:15:17,934  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:15:17,937  INFO  [OK] test_upload_gate.py — 5 properties → tests.
+2026-03-15 17:15:26,121  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:15:26,122  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:15:27,921  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:15:27,930  INFO  [OK] test_versions_stream.py — 5 properties → tests.
+2026-03-15 17:15:36,775  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:15:36,779  INFO  [OK] test_view_tally.py — 5 properties → tests.
+2026-03-15 17:15:44,940  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:15:44,941  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:15:46,912  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:15:46,915  INFO  [OK] test_views_moving_mean.py — 6 properties → tests.
+2026-03-15 17:15:55,110  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:15:55,111  INFO  Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-03-15 17:15:57,151  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:15:57,157  INFO  [OK] test_volume_moving_mean.py — 6 properties → tests.
+2026-03-15 17:16:05,457  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:16:05,458  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:16:08,640  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:16:08,687  INFO  [OK] test_votes_apportion.py — 7 properties → tests.
+2026-03-15 17:16:17,836  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:16:17,839  INFO  [OK] test_warm_cache_loader.py — 5 properties → tests.
+2026-03-15 17:16:26,668  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:16:26,672  INFO  [OK] test_warning_meter.py — 5 properties → tests.
+2026-03-15 17:16:34,860  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-03-15 17:16:34,860  INFO  Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-03-15 17:16:37,960  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:16:37,965  INFO  [OK] test_water_allocator.py — 7 properties → tests.
+2026-03-15 17:16:47,633  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:16:47,637  INFO  [OK] test_weights_union.py — 5 properties → tests.
+2026-03-15 17:16:56,862  INFO  HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-15 17:16:56,868  INFO  [OK] test_windowed_error_rate.py — 5 properties → tests.
+2026-03-15 17:17:04,874  INFO  ============================================================
+2026-03-15 17:17:04,874  INFO  Done.  Generated: 179  Skipped: 71  Failed: 0
+2026-03-15 17:17:04,874  WARNING  Files with syntax errors (need manual fix): ['file_chunk_stitch', 'ledger_balance_rollup', 'message_counter', 'schedule_car', 'time_range_filter']
